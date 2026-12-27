@@ -1,0 +1,14 @@
+﻿order_id,date,customer_id,city,category,quantity,unit_price,status
+1001,2026-01-05,C01,Porto Alegre,Eletronicos,1,1200.00,Concluido
+1002,2026-01-08,C02,Curitiba,Acessorios,2,150.00,concluído
+1003,2026-01-12,C03,Sao Paulo,Eletronicos,1,2400.00,Cancelado
+1003,2026-01-12,C03,Sao Paulo,Eletronicos,1,2400.00,Cancelado
+1004,2026-01-19,C01,Porto Alegre,Casa,3,180.00,CONCLUIDO
+1005,2026-02-03,C04,Florianopolis,Acessorios,4,90.00,Concluido
+1006,2026-02-14,C05,Belo Horizonte,Casa,2,320.00,Cancelado
+1007,2026-02-22,C02,Curitiba,Eletronicos,1,1850.00,Concluido
+1008,2026-03-04,C06,Porto Alegre,Moda,2,260.00,Concluido
+1009,2026-03-11,C07,Rio de Janeiro,Moda,1,410.00,Concluido
+1010,2026-03-25,C04,Florianopolis,Casa,1,540.00,Concluido
+1011,2026-04-02,C08,Sao Paulo,Eletronicos,1,980.00,Concluido
+1012,2026-04-17,C03,Sao Paulo,Acessorios,3,120.00,Cancelado
